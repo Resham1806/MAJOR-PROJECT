@@ -1,0 +1,20 @@
+{
+  "built_at": "2026-11-01T18:32:00.310250+00:00",
+  "record_count": 583,
+  "vocabulary_size": 16378,
+  "matrix_shape": [
+    583,
+    16378
+  ],
+  "ngram_range": [
+    1,
+    2
+  ],
+  "min_df": 1,
+  "source_files": [
+    "WebScrap_Dataset_final.xlsx"
+  ],
+  "source_dataset": "WebScrap_Dataset_final.xlsx",
+  "worksheet": "WebScrap_Dataset",
+  "method": "sklearn TfidfVectorizer + cosine_similarity at query time"
+}
